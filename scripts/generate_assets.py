@@ -144,8 +144,8 @@ def make_hero(mode: str) -> str:
       <circle cx="56" cy="40" r="3.5" fill="{t["text"]}"/>
     </g>
 
-    <!-- Animated Signal Wave behind right side -->
-    <path class="dash" d="M 540 168 L 575 168 L 588 142 L 602 184 L 616 154 L 630 168 L 690 168" fill="none" stroke="url(#accent-{mode})" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+    <!-- Animated Signal Wave on right side (clear of text) -->
+    <path class="dash" d="M 605 112 L 626 112 L 636 90 L 647 126 L 658 100 L 668 112 L 700 112" fill="none" stroke="url(#accent-{mode})" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
 
     <!-- Main Identity -->
     <text x="40" y="108" font-family="{FONT_SANS}" font-size="38" font-weight="800" letter-spacing="-0.8" fill="{t["text"]}">Jake Daniels<tspan fill="{t["amber"]}">.</tspan></text>
