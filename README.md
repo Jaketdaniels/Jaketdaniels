@@ -4,8 +4,6 @@
 
 ## Jake Daniels
 
-Communications, marketing and technology — based in London.
-
 Nine years across corporate communications, commercial development and independent consultancy ([netM8](https://netm8.com)), alongside building web, mobile and edge software.
 
 ---
